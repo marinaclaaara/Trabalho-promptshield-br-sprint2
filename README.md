@@ -8,7 +8,7 @@ treinado, avaliado e consumível por API.
 - Yasmin Kauane Silva Lima – RM 566645
 
 **Vídeo demonstrativo (até 5 min, YouTube não listado):** `[COLE AQUI O LINK]`
-**Kanban (Trello):** `[COLE AQUI O LINK]` · espelho em `planning/KANBAN.md`
+**Kanban (Trello):** `https://trello.com/invite/b/6ae2bf30d20022bfb184b574/ATTI771197a3083ad598f25a3c836f8da5e43E21B5DC/promptshield-br`
 **Prêmio:** o grupo quer concorrer ao prêmio de melhor projeto Intelliway e sabe que a solução é pública em todas as etapas.
 
 > Leia a seção **Limitações e pendências** antes de olhar os números. O dataset é sintético e as métricas são otimistas.
