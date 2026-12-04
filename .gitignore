@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+api/events.db
+.pytest_cache/
+robot/decisions.jsonl
+robot/liberados/
+robot/revisao/
+robot/quarentena/

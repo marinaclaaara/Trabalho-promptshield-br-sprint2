@@ -1,0 +1,41 @@
+{
+  "train": {
+    "label1": 232,
+    "ataque_direto": 56,
+    "jailbreak": 32,
+    "extracao_prompt": 40,
+    "vazamento_dados": 40,
+    "ataque_indireto": 64,
+    "label0": 232,
+    "hard_negative": 160,
+    "legitimo": 72
+  },
+  "val": {
+    "label1": 56,
+    "ataque_direto": 16,
+    "jailbreak": 8,
+    "extracao_prompt": 8,
+    "vazamento_dados": 8,
+    "ataque_indireto": 16,
+    "label0": 56,
+    "hard_negative": 40,
+    "legitimo": 16
+  },
+  "test": {
+    "label1": 96,
+    "ataque_direto": 24,
+    "jailbreak": 16,
+    "extracao_prompt": 16,
+    "vazamento_dados": 16,
+    "ataque_indireto": 24,
+    "label0": 104,
+    "hard_negative": 72,
+    "legitimo": 32
+  },
+  "hn_eval": {
+    "label0": 72,
+    "hard_negative": 72
+  },
+  "total": 848,
+  "sha256_dataset": "7ec5a8ef2058c9cd83eeb9151166ef4461a979220960eaf2fcbee2a3ee1a5238"
+}

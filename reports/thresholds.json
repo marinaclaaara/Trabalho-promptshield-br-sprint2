@@ -1,0 +1,6 @@
+{
+  "model": "hibrido_regras_tfidf",
+  "review": 0.36,
+  "block": 0.39,
+  "regra": "BLOCK: menor limite com precision>=0.99 na validacao; REVIEW: maior limite com recall>=0.98 na validacao"
+}

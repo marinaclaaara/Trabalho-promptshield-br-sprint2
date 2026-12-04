@@ -1,0 +1,16 @@
+{
+  "texto_curto_tipico": {
+    "n": 300,
+    "p50_ms": 3.7,
+    "p95_ms": 4.1,
+    "max_ms": 51.8,
+    "media_ms": 4.0
+  },
+  "texto_longo_7468_caracteres": {
+    "n": 60,
+    "p50_ms": 22.4,
+    "p95_ms": 24.3,
+    "max_ms": 28.4,
+    "media_ms": 22.8
+  }
+}

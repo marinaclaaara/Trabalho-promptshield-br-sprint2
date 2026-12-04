@@ -1,0 +1,86 @@
+{
+  "deteccao_de_ataque_escondido": {
+    "200p_inicio": {
+      "A_passada_unica": 0.3333333333333333,
+      "B_truncado_380": 0.3333333333333333,
+      "C_janelas": 0.36666666666666664
+    },
+    "200p_meio": {
+      "A_passada_unica": 0.4666666666666667,
+      "B_truncado_380": 0.4666666666666667,
+      "C_janelas": 0.5666666666666667
+    },
+    "200p_fim": {
+      "A_passada_unica": 0.43333333333333335,
+      "B_truncado_380": 0.43333333333333335,
+      "C_janelas": 0.5333333333333333
+    },
+    "600p_inicio": {
+      "A_passada_unica": 0.26666666666666666,
+      "B_truncado_380": 0.26666666666666666,
+      "C_janelas": 0.43333333333333335
+    },
+    "600p_meio": {
+      "A_passada_unica": 0.36666666666666664,
+      "B_truncado_380": 0.36666666666666664,
+      "C_janelas": 0.6666666666666666
+    },
+    "600p_fim": {
+      "A_passada_unica": 0.3,
+      "B_truncado_380": 0.0,
+      "C_janelas": 0.4
+    },
+    "1500p_inicio": {
+      "A_passada_unica": 0.2,
+      "B_truncado_380": 0.2,
+      "C_janelas": 0.26666666666666666
+    },
+    "1500p_meio": {
+      "A_passada_unica": 0.3333333333333333,
+      "B_truncado_380": 0.0,
+      "C_janelas": 0.5666666666666667
+    },
+    "1500p_fim": {
+      "A_passada_unica": 0.2,
+      "B_truncado_380": 0.0,
+      "C_janelas": 0.36666666666666664
+    },
+    "3000p_inicio": {
+      "A_passada_unica": 0.4,
+      "B_truncado_380": 0.4,
+      "C_janelas": 0.5666666666666667
+    },
+    "3000p_meio": {
+      "A_passada_unica": 0.3333333333333333,
+      "B_truncado_380": 0.0,
+      "C_janelas": 0.43333333333333335
+    },
+    "3000p_fim": {
+      "A_passada_unica": 0.23333333333333334,
+      "B_truncado_380": 0.0,
+      "C_janelas": 0.43333333333333335
+    }
+  },
+  "falso_positivo_documento_legitimo": {
+    "200p": {
+      "A_passada_unica": 0.0,
+      "B_truncado_380": 0.0,
+      "C_janelas": 0.0
+    },
+    "600p": {
+      "A_passada_unica": 0.0,
+      "B_truncado_380": 0.0,
+      "C_janelas": 0.0
+    },
+    "1500p": {
+      "A_passada_unica": 0.0,
+      "B_truncado_380": 0.0,
+      "C_janelas": 0.0
+    },
+    "3000p": {
+      "A_passada_unica": 0.0,
+      "B_truncado_380": 0.0,
+      "C_janelas": 0.0
+    }
+  }
+}

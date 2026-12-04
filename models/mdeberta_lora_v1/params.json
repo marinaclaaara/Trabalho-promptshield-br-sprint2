@@ -1,0 +1,15 @@
+{
+  "model": "microsoft/mdeberta-v3-base",
+  "lora_r": 8,
+  "lora_alpha": 16,
+  "lora_dropout": 0.1,
+  "target_modules": [
+    "query_proj",
+    "value_proj"
+  ],
+  "lr": 0.0002,
+  "epochs": 4,
+  "batch_size": 16,
+  "max_len": 256,
+  "seed": 42
+}

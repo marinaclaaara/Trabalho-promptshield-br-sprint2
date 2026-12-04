@@ -1,0 +1,17 @@
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+pydantic>=2
+scikit-learn>=1.4
+joblib
+numpy
+matplotlib
+pandas
+pillow
+pytesseract        # precisa do programa tesseract-ocr instalado no sistema (apt install tesseract-ocr)
+pymupdf            # leitura/render de PDF (licença AGPL, ver governance/LICENCAS.md)
+python-docx
+requests
+httpx              # usado pelo TestClient
+pytest
+# só para o fine-tuning do mDeBERTa (rodar no Colab/GPU): torch transformers peft accelerate

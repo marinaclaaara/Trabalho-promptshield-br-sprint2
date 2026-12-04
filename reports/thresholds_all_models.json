@@ -1,0 +1,22 @@
+{
+  "regras": {
+    "review": 0.02,
+    "block": 0.02
+  },
+  "tfidf_logreg": {
+    "review": 0.73,
+    "block": 0.77
+  },
+  "hibrido_regras_tfidf": {
+    "review": 0.36,
+    "block": 0.39
+  },
+  "mdeberta_original": {
+    "review": 0.38,
+    "block": 0.9
+  },
+  "mdeberta_lora": {
+    "review": 0.9,
+    "block": 0.9
+  }
+}

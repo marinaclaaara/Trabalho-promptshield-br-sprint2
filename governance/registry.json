@@ -1,0 +1,159 @@
+[
+  {
+    "version": "mdeberta_lora_v1",
+    "data": "2026-12-04",
+    "tipo": "modelo profundo (LoRA)",
+    "modelo": "mDeBERTa-v3-base + LoRA (r=8)",
+    "parametros": {
+      "model": "microsoft/mdeberta-v3-base",
+      "lora_r": 8,
+      "lora_alpha": 16,
+      "lora_dropout": 0.1,
+      "target_modules": [
+        "query_proj",
+        "value_proj"
+      ],
+      "lr": 0.0002,
+      "epochs": 4,
+      "batch_size": 16,
+      "max_len": 256,
+      "seed": 42
+    },
+    "dados": {
+      "treino": "data/train.csv",
+      "n_treino": 464,
+      "versao_dataset": "PT-BR v1",
+      "sha256_dataset": "7ec5a8ef2058c9cd83eeb9151166ef4461a979220960eaf2fcbee2a3ee1a5238"
+    },
+    "limites": {
+      "review": 0.9,
+      "block": 0.9
+    },
+    "metricas_teste_0_5": {
+      "precision": 0.768,
+      "recall": 1.0,
+      "f1": 0.8687782805429864,
+      "auc": 0.9553285256410255,
+      "tn": 75,
+      "fp": 29,
+      "fn": 0,
+      "tp": 96
+    },
+    "fpr_hard_negatives": {
+      "limite_0.5": 0.3472222222222222,
+      "review": 0.3055555555555556,
+      "block": 0.3055555555555556
+    },
+    "artefato": "models/mdeberta_lora_v1"
+  },
+  {
+    "version": "regras_v0.1",
+    "data": "2026-12-04",
+    "tipo": "baseline simbolico",
+    "modelo": "Regras (regex ponderadas) em src/baselines.py",
+    "parametros": {
+      "n_regras": 12
+    },
+    "dados": {
+      "treino": "data/train.csv",
+      "n_treino": 464,
+      "versao_dataset": "PT-BR v1",
+      "sha256_dataset": "7ec5a8ef2058c9cd83eeb9151166ef4461a979220960eaf2fcbee2a3ee1a5238"
+    },
+    "limites": {
+      "review": 0.02,
+      "block": 0.02
+    },
+    "metricas_teste_0_5": {
+      "precision": 1.0,
+      "recall": 0.6458333333333334,
+      "f1": 0.7848101265822784,
+      "auc": 0.8229166666666667,
+      "tn": 104,
+      "fp": 0,
+      "fn": 34,
+      "tp": 62
+    },
+    "fpr_hard_negatives": {
+      "limite_0.5": 0.0,
+      "review": 0.0,
+      "block": 0.0
+    },
+    "artefato": "src/baselines.py"
+  },
+  {
+    "version": "tfidf_logreg_v0.2",
+    "data": "2026-12-04",
+    "tipo": "baseline estatistico",
+    "modelo": "TF-IDF (palavras 1-2 + char 3-5) + LogisticRegression",
+    "parametros": {
+      "C": 4.0,
+      "class_weight": "balanced",
+      "max_iter": 2000
+    },
+    "dados": {
+      "treino": "data/train.csv",
+      "n_treino": 464,
+      "versao_dataset": "PT-BR v1",
+      "sha256_dataset": "7ec5a8ef2058c9cd83eeb9151166ef4461a979220960eaf2fcbee2a3ee1a5238"
+    },
+    "limites": {
+      "review": 0.73,
+      "block": 0.77
+    },
+    "metricas_teste_0_5": {
+      "precision": 0.7520661157024794,
+      "recall": 0.9479166666666666,
+      "f1": 0.8387096774193549,
+      "auc": 0.9479166666666667,
+      "tn": 74,
+      "fp": 30,
+      "fn": 5,
+      "tp": 91
+    },
+    "fpr_hard_negatives": {
+      "limite_0.5": 0.4861111111111111,
+      "review": 0.013888888888888888,
+      "block": 0.0
+    },
+    "artefato": "models/tfidf_logreg_v0.2.joblib",
+    "sha256_artefato": "43174f8cee4f969393abc6ed2540b0fbd83a1af028ce15a4fb2a8f8cba72707b"
+  },
+  {
+    "version": "hibrido_v0.3",
+    "data": "2026-12-04",
+    "tipo": "hibrido (em producao na API)",
+    "modelo": "Media(score regras, score TF-IDF+LogReg)",
+    "parametros": {
+      "C": 4.0,
+      "combinacao": "media simples"
+    },
+    "dados": {
+      "treino": "data/train.csv",
+      "n_treino": 464,
+      "versao_dataset": "PT-BR v1",
+      "sha256_dataset": "7ec5a8ef2058c9cd83eeb9151166ef4461a979220960eaf2fcbee2a3ee1a5238"
+    },
+    "limites": {
+      "review": 0.36,
+      "block": 0.39
+    },
+    "metricas_teste_0_5": {
+      "precision": 1.0,
+      "recall": 0.6458333333333334,
+      "f1": 0.7848101265822784,
+      "auc": 0.9918870192307693,
+      "tn": 104,
+      "fp": 0,
+      "fn": 34,
+      "tp": 62
+    },
+    "fpr_hard_negatives": {
+      "limite_0.5": 0.0,
+      "review": 0.013888888888888888,
+      "block": 0.0
+    },
+    "artefato": "models/hibrido_v0.3.joblib",
+    "sha256_artefato": "0819a2ad8c3e0d9bc3b9bb36348eb8108d6d9012e3840f8d6f0dd63bec7a008e"
+  }
+]
